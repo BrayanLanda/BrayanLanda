@@ -21,8 +21,8 @@ My goal is to combine creativity, problem-solving, and software engineering best
 
 - ✨ Lifelong learner and technology enthusiast.
 - 🌱 Always learning and exploring new technologies.
-- 💻 Passionate about Full Stack and Mobile Development.
-- 🏗️ Interested in software architecture, clean code, and best practices.
+- 💻 Passionate about Full Stack Development.
+- 🏗️ Interested in software architecture, clean code, and design patterns.
 - 🚀 Focused on building scalable and maintainable applications.
 - 🤝 I enjoy sharing knowledge and collaborating on meaningful projects.
 - ❤️ Inspired by the community and driven to make a positive impact.
@@ -52,12 +52,6 @@ My goal is to combine creativity, problem-solving, and software engineering best
 ![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F)
 ![TypeORM](https://img.shields.io/badge/TypeORM-0D1117?style=for-the-badge&logo=typeorm&logoColor=FE0803)
-
-### 📱 Mobile Development
-
-![Kotlin](https://img.shields.io/badge/Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
-![Android](https://img.shields.io/badge/Android-0D1117?style=for-the-badge&logo=android&logoColor=3DDC84)
-![Android Studio](https://img.shields.io/badge/Android_Studio-0D1117?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
 
 ### 🗄️ Databases
 
@@ -92,41 +86,29 @@ My goal is to combine creativity, problem-solving, and software engineering best
 <div align="center">
 
   <img
-    src="https://github-stats-extended.vercel.app/api?username=BrayanLanda&show_icons=true&include_all_commits=true&theme=vision-friendly-dark&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=BrayanLanda&show_icons=true&include_all_commits=true&hide_rank=true&show=contributions&number_format=long&theme=vision-friendly-dark&hide_border=true"
     alt="GitHub Stats"
-    width="49%"
+    height="210"
   />
 
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=BrayanLanda&layout=compact&theme=vision-friendly-dark&hide_border=true&langs_count=8"
     alt="Top Languages"
-    width="40%"
-  />
-
-</div>
-
-<br>
-
-<div align="center">
-
-  <img
-    src="https://streak-stats.demolab.com/?user=BrayanLanda&theme=vision-friendly-dark&hide_border=true"
-    alt="GitHub Streak"
-    width="65%"
+    height="210"
   />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 🔥 GitHub Contributions
 
 <div align="center">
 
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=BrayanLanda&bg_color=000000&color=ffb000&line=7957d5&point=ffffff&area=true&hide_border=true"
-    alt="GitHub Contribution Graph"
-    width="98%"
+    src="https://streak-stats.demolab.com/?user=BrayanLanda&theme=vision-friendly-dark&hide_border=true"
+    alt="GitHub Streak"
+    width="70%"
   />
 
 </div>
@@ -137,7 +119,8 @@ My goal is to combine creativity, problem-solving, and software engineering best
 
 - Building scalable Full Stack applications.
 - Improving software architecture and design patterns.
-- Developing efficient and reliable mobile applications.
+- Developing secure and efficient REST APIs.
+- Optimizing database performance and data management.
 - Exploring automation, CI/CD, and containerization.
 - Writing clean, maintainable, and high-quality code.
 - Continuous learning and professional growth.
